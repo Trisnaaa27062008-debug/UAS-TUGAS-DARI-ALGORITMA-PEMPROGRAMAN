@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Singkat</title>
+</head>
+<body>
+
+    <form action="proses.php" method="POST">
+        <fieldset>
+            <legend>Form Singkat</legend>
+            <p><label>Nama: <input type="text" name="nama" required></label></p>
+            <p><label>Email: <input type="email" name="email" required></label></p>
+            <p>
+                <label><input type="radio" name="jk" value="L"> Laki-laki</label>
+                <label><input type="radio" name="jk" value="P"> Perempuan</label>
+            </p>
+            <p>
+                <select name="kota">
+                    <option value="jakarta">Jakarta</option>
+                    <option value="bandung">Bandung</option>
+                </select>
+            </p>
+            <p><textarea name="pesan" rows="2" placeholder="Pesan..."></textarea></p>
+            <p><label><input type="checkbox" name="setuju" required> Setuju</label></p>
+            <button type="submit">Kirim</button>
+        </fieldset>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Tag, Elemen, dan Atribut HTML</title>
+</head>
+<body id="halaman-utama">
+
+    <!-- Komentar HTML: tidak tampil di browser -->
+    <h1 class="judul-utama" title="Judul halaman latihan HTML">Belajar HTML Dasar</h1>
+
+    <!-- Elemen <p> dengan atribut global 'class' dan teks di dalamnya -->
+    <p class="teks-pengantar">
+        Ini adalah contoh <strong><em>elemen bersarang</em></strong> di dalam paragraf.
+    </p>
+
+    <!-- Elemen <a> menggunakan atribut wajib 'href' dan atribut 'target' -->
+    <p>
+        Kunjungi referensi belajar di
+        <a href="https://developer.mozilla.org/id/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+            MDN Web Docs HTML
+        </a>.
+    </p>
+
+    <!-- Elemen <img> (void element) menggunakan atribut 'src', 'alt', 'width', dan 'data-kategori' -->
+    <img src="gambar-contoh.jpg" alt="Ilustrasi struktur elemen HTML" width="240" data-kategori="latihan">
+
+    <!-- Contoh input dengan atribut boolean 'required' -->
+    <form action="#" method="get">
+        <label for="nama-siswa">Nama:</label>
+        <input type="text" id="nama-siswa" name="nama" placeholder="Tulis namamu" required>
+        <button type="submit">Kirim</button>
+    </form>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar Audio HTML #14</title>
+</head>
+<body>
+
+    <h1>Menambahkan Audio di HTML5</h1>
+
+    <!-- Pemutar audio standar dengan beberapa format -->
+    <audio controls>
+        <source src="audio.mpeg" type="audio/mpeg">
+        <source src="audio/lagu.ogg" type="audio/ogg">
+        Browser Anda tidak mendukung tag audio HTML5.
+    </audio>
+
+    <!-- Audio latar berulang (autoplay sering dibatasi kebijakan browser) -->
+    <audio hidden autoplay loop>
+        <source src="audio/latar.mp3" type="audio/mpeg">
+    </audio>
+
+</body>
+</html>
